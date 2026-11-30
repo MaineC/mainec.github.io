@@ -8,9 +8,9 @@ tags: [LLM, summary, video]
 
 I wanted to figure out, how well the Gemini LLM does when summarizing content. As a test case I used the <a href="https://www.youtube.com/watch?v=67NBGbCGAE8">recording of my CIVI/CON keynote</a> on the three pillars of successful open source strategy, asked it to provide a blog post containing a summary of the talk in the tone of voice of my own blog. I also asked it to remove the final section about the relation of what I talked about to AI and instead write about the importance of building local capacity, capability and on investing long term.
 
-The result is included below. Going from my leaky memory (did I mention that I'm not a fan of hearing my own voice on recordings?), it does cover the core narrative. It skips the interactive part with input from the audience. It only touches upon the related panel session after the talk.
+The result is included below. Going from my leaky memory (did I mention that I'm not a fan of hearing my own voice on recordings?), it does cover the core narrative. It skips the interactive part with input from the audience. It only touches upon the related panel session after the talk. It added information that wasn't there initially - the link to AI being one, but the reference to licenses being the other one. Both fit the general discussion online but wasn't part of the particular talk.
 
-I wonder what people who saw the keynote or watched the recording would have as feedback to the summary below. Looking back, me personally I clearly didn't take the time to do a writeup of the talk given.
+I wonder what people who saw the keynote or watched the recording would have as feedback to the summary below. Looking back, me personally I clearly didn't take the time to do a writeup of the talk given. I guess I wouldn't take the summary at face value, though it is close enough to the real one for the decision on whether watching the talk is worth my time. Though doing a cross check with the title and speaker name only (omitting the specific video) was already enough information for the LLM to come up with a prediction close enough to the real talk.
 
 
 ## Notes on CIVI/CON 2026: The three pillars of a successful open source strategy
