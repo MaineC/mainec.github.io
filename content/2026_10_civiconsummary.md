@@ -1,6 +1,6 @@
 ---
 title: "How well do LLM based video summaries work?"
-date: 2026-11-30T18:29:28+02:00
+date: 2026-11-30T18:29:28+02:01
 tags: [LLM, summary, video]
 ---
 
