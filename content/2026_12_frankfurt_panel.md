@@ -1,6 +1,6 @@
 ---
 title: "A panel on open source in the public sector"
-date: 2026-12-03T18:29:28+02:01
+date: 2026-12-03T16:00:00+02:01
 tags: [ASF, Apache, Open Source, public admin]
 ---
 
