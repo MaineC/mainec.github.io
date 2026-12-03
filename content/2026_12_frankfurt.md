@@ -34,3 +34,5 @@ I left the audience with a few quotes related to open source that crossed my pat
 * Gaining by sharing as an expression of how participation in open source implies gaining knowledge, gaining first mover advantage.
 * Building bridges as a synonym the internationality of open source projects - spanning corporations, language barriers, continents, cultures, timezones. All that though does require investment especially in terms of employment time.
 * Come for the code - stay for the people, where often a first contribution is technology focused, but contributors stick around for the community.
+
+More to come in a next post on the panel session following the block with short talks.
